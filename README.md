@@ -7,6 +7,29 @@ This assignment evaluates your ability to:
 - write focused tests to reproduce a bug,
 - implement a minimal, reviewable fix.
 
+## Running tests locally
+I used vitest verson "4.0.18"
+
+```bash
+npm install
+npm test
+```
+
+## Running tests with Docker
+Firstly, I created a .dockerignore file to avoid copying conflicting node_modules for local and docker created oners. I committed the following:
+
+node_modules
+pnpm-lock.yaml
+package-lock.json
+yarn.lock
+
+To run the docker version:
+
+```bash
+docker build -t assignment .
+docker run assignment
+```
+
 ## What you will do
 
 ### 1) Dockerfile (required)
@@ -57,7 +80,7 @@ Create `EXPLANATION.md` (max 250 words) containing:
 - **What was the bug?**
 - **Why did it happen?**
 - **Why does your fix solve it?**
-- **One realistic case / edge case your tests still don’t cover**
+- **One realistic case / edge case your tests still don't cover**
 
 ## Submission
 
