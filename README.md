@@ -8,7 +8,7 @@ This assignment evaluates your ability to:
 - implement a minimal, reviewable fix.
 
 ## Running tests locally
-I used vitest verson "4.0.18"
+I used vitest version "4.0.18"
 
 ```bash
 npm install
@@ -16,7 +16,7 @@ npm test
 ```
 
 ## Running tests with Docker
-Firstly, I created a .dockerignore file to avoid copying conflicting node_modules for local and docker created oners. I committed the following:
+Firstly, I created a .dockerignore file to avoid copying conflicting node_modules for local and docker created ones. I committed the following:
 
 node_modules
 pnpm-lock.yaml
